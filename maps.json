@@ -1,0 +1,54 @@
+[
+  {
+    "name": "MH_LowerMall",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/MH_LowerMall.svg"
+  },
+  {
+    "name": "MH_UpperMall",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/MH_UpperMall.svg"
+  },
+  {
+    "name": "Zone1_Everyday Convenience",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone1_Everyday%20Convenience.svg"
+  },
+  {
+    "name": "Zone10_FoodCourt",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone10_FoodCourt.svg"
+  },
+  {
+    "name": "Zone11_Lower Retail Park",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone11_Lower%20Retail%20Park.svg"
+  },
+  {
+    "name": "Zone2_Hight Street (Lower Mall)",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone2_Hight%20Street%20%28Lower%20Mall%29.svg"
+  },
+  {
+    "name": "Zone3_Hight Street (Lower Mall)",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone3_Hight%20Street%20%28Lower%20Mall%29.svg"
+  },
+  {
+    "name": "Zone4_Prime Fashion (Lower Mall)",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone4_Prime%20Fashion%20%28Lower%20Mall%29.svg"
+  },
+  {
+    "name": "Zone5_Finance Quarter",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone5_Finance%20Quarter.svg"
+  },
+  {
+    "name": "Zone6_Leisure Quarter",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone6_Leisure%20Quarter.svg"
+  },
+  {
+    "name": "Zone7_High Street (Upper Mall)",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone7_High%20Street%20%28Upper%20Mall%29.svg"
+  },
+  {
+    "name": "Zone8_Prime Fashion (Upper Mall)",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone8_Prime%20Fashion%20%28Upper%20Mall%29.svg"
+  },
+  {
+    "name": "Zone9_EveryDay Lifestyle",
+    "url": "https://raw.githubusercontent.com/deepakmunjral-redical/powerbi-maps/refs/heads/main/Zone9_EveryDay%20Lifestyle.svg"
+  }
+]
