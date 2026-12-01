@@ -4,8 +4,8 @@
    height="2245.3"
    version="1.1"
    id="svg1"
-   sodipodi:docname="MH_LowerMall_Zone10.svg"
-   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="Zone 11- Lower Retail Park.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -20,12 +20,12 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="4.0000001"
-     inkscape:cx="242.99999"
-     inkscape:cy="2115.1249"
-     inkscape:window-width="1920"
-     inkscape:window-height="1111"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
+     inkscape:cx="280.74999"
+     inkscape:cy="2192.1249"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg1"
      showgrid="false" />
@@ -74458,21 +74458,69 @@
      d="m 126,1920 802,6 4,-156 -140,6 4,-340 h 116 l 4,-210 -320,-4 4,34 -114,-2 -332,-4 2,454 -28,68 2,158 z"
      id="Zone9"
      inkscape:label="Everyday Covenience" />
+  <text
+     xml:space="preserve"
+     style="font-size:54.3219px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.94499;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="260.01636"
+     y="1174.0477"
+     id="text2-7-8-5"
+     transform="matrix(0.73735255,-0.0026086,0.00645424,1.3561805,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8-1"
+       x="260.01636"
+       y="1174.0477"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.94499;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 1 - Everyday Convenience</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;paint-order:markers fill stroke"
      d="m 936.20938,1224.0018 -341.53258,-1.4142 -2.12132,31.1127 -467.39758,0.7071 4.24264,-91.2167 19.79899,-5.6569 -4.94975,-96.1665 48.79037,-31.1127 -4.24264,-66.46806 4.94975,-103.23759 242.53762,7.07107 44.54773,-2.12132 0.70711,-103.94469 226.98128,4.24264 1.41421,138.59293 22.62742,-2.82843 72.12489,-72.832 78.48885,-12.72792 33.23402,-14.84925 244.65891,2.12133 -0.7071,272.23609 -0.7071,60.1041 36.0625,33.234 41.0122,-0.7071 -1.4143,188.7975 -171.1198,-0.7071 2.1213,-127.2792 -68.58933,1.4142 1.41421,119.501 -56.56854,-2.8284 2.12132,-126.5721 z"
      id="Zone1"
      inkscape:label="High Street (JD Sports)" />
+  <text
+     xml:space="preserve"
+     style="font-size:54.3807px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="448.73373"
+     y="793.40137"
+     id="text2-7-8"
+     transform="matrix(0.73653617,-0.00261148,0.0064471,1.3576837,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8"
+       x="448.73373"
+       y="793.40137"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 2 - Hight Street (Lower Mall)</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;paint-order:markers fill stroke"
      d="m 2515.8859,1361.8877 -55.1543,43.8406 -39.598,-1.4142 -77.7817,7.071 -138.593,142.8356 -50.9116,-29.6985 -257.3869,270.1148 -32.5269,-43.8406 -31.1127,26.8701 -48.0833,-11.3138 -28.2843,25.4559 -32.5269,-1.4142 -79.1959,-87.6813 -77.7818,-108.8944 352.1392,-350.725 L 1955,1196.5 l -42.5,-44 147,-141.5 119,-111 302,308 -51,56 z"
      id="Zone5"
      inkscape:label="Finance Quarter" />
+  <text
+     xml:space="preserve"
+     style="font-size:56.0435px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:3.03831;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="2603.4238"
+     y="1000.7962"
+     id="text2-7-8-52-2-6"
+     transform="matrix(0.69557809,-0.00276525,0.00608858,1.4376289,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8-7-3-8"
+       x="2603.4238"
+       y="1000.7962"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:3.03831;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 5 - Finance Quarter</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;paint-order:markers fill stroke"
      d="m 1238,1362 -5,-199 -39,6 -33,-33 2,-332 -85,-2 1,-187 -167,-6 -3,-295 238,1 49,48 256,-248 151,145 -65,62 266,268 -159,164 -80,132 15,86 -108,110 -8,7 70,70 -140,153 -60,-57 z"
      id="Zone2"
      inkscape:label="Hight Street LM" />
+  <text
+     xml:space="preserve"
+     style="font-size:51.6565px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.80047;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="1290.5762"
+     y="424.62628"
+     id="text2-7-8-52"
+     transform="matrix(0.77556992,-0.00248005,0.00678878,1.2893527,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8-7"
+       x="1290.5762"
+       y="424.62628"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.80047;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 3 - Hight Street (Lower Mall)</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;paint-order:markers fill stroke"
      d="m 1804.5365,592.55548 346.4823,336.58283 -241.8305,230.51679 45.2548,36.7696 -229.1026,237.5879 -224.8599,-189.5047 -9.8995,-38.1837 43.8406,-45.2549 -70.7107,-72.1249 115.9656,-113.13704 -14.1422,-93.3381 80.6102,-127.27922 z"
@@ -74480,64 +74528,16 @@
      inkscape:label="Prime Fashion" />
   <text
      xml:space="preserve"
-     style="font-size:66.9936px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.4778;paint-order:markers fill stroke"
-     x="552.48596"
-     y="701.7608"
-     id="text2"
-     transform="scale(0.6762017,1.4788487)"><tspan
+     style="font-size:52.2762px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.83407;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="306.58844"
+     y="1390.7927"
+     id="text2-7-8-52-2"
+     transform="matrix(0.48409737,-0.49594997,1.0327493,1.0076651,0,0)"><tspan
        sodipodi:role="line"
-       id="tspan2"
-       x="552.48596"
-       y="701.7608"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.4778;stroke-opacity:1">Zone 1 - High Street - (JD Sports)</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:68.4829px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.51066;paint-order:markers fill stroke"
-     x="306.94962"
-     y="962.05511"
-     id="text2-7"
-     transform="scale(0.58471654,1.7102304)"><tspan
-       sodipodi:role="line"
-       id="tspan2-7"
-       x="306.94962"
-       y="962.05511"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.51066;stroke-opacity:1">Zone 9 - Everyday Convenience</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:66.9936px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.4778;paint-order:markers fill stroke"
-     x="1453.5306"
-     y="371.10617"
-     id="text2-4"
-     transform="scale(0.6762017,1.4788487)"><tspan
-       sodipodi:role="line"
-       id="tspan2-1"
-       x="1453.5306"
-       y="371.10617"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.4778;stroke-opacity:1">Zone 2 - High Street LM (Mrs Café)</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:72.165px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.59188;paint-order:markers fill stroke"
-     x="753.39221"
-     y="1248.2581"
-     id="text2-7-9"
-     transform="matrix(0.47884299,-0.38869101,1.0218725,1.2588831,0,0)"><tspan
-       sodipodi:role="line"
-       id="tspan2-7-6"
-       x="753.39221"
-       y="1248.2581"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.59188;stroke-opacity:1">Zone 4 - Prime Fashion LM</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:79.2416px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.74798;paint-order:markers fill stroke"
-     x="783.88837"
-     y="1424.0259"
-     id="text2-7-6"
-     transform="matrix(0.45535474,-0.36752692,1.0830386,1.3219455,0,0)"><tspan
-       sodipodi:role="line"
-       id="tspan2-7-5"
-       x="783.88837"
-       y="1424.0259"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.74798;stroke-opacity:1">Zone 5 - Finance Quarter</tspan></text>
+       id="tspan2-7-8-7-3"
+       x="306.58844"
+       y="1390.7927"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.83407;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 4 - Prime Fashion ( Lower Mall)</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#fffffc;paint-order:markers fill stroke"
      d="m 1286.2272,1449.5689 -0.7071,122.3295 44.5478,3.5355 -1.4143,-126.5721 z"

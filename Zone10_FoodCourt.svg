@@ -4,8 +4,8 @@
    height="2245.3"
    version="1.1"
    id="svg1"
-   sodipodi:docname="MH_UpperMall_Zone8.svg"
-   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="Zone 10 - Food Court.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -20,12 +20,12 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="2.592081"
-     inkscape:cx="1430.8966"
-     inkscape:cy="1725.4476"
-     inkscape:window-width="1920"
-     inkscape:window-height="1111"
-     inkscape:window-x="-9"
-     inkscape:window-y="-9"
+     inkscape:cx="1492.6231"
+     inkscape:cy="1495.5165"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg1" />
   <defs
@@ -58240,16 +58240,52 @@
      d="m 961.38964,1305.5147 -483.00956,1.5431 -3.08633,27.7769 -371.90193,6.1727 -3.08632,-495.35488 h 561.7108 l 1.54316,149.68667 h 50.92433 l 60.1833,-70.98543 69.44227,-26.23375 55.55381,-10.80213 4.62949,-3.08632 3.08632,251.53534 54.01066,94.1328 z"
      id="Zone7"
      inkscape:label="Leisure Quarter" />
+  <text
+     xml:space="preserve"
+     style="font-size:54.3807px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="294.01346"
+     y="833.18994"
+     id="text2-7-8"
+     transform="matrix(0.73653617,-0.00261148,0.0064471,1.3576837,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8"
+       x="294.01346"
+       y="833.18994"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 6 - Leisure Quarter</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;stroke-opacity:1;paint-order:markers fill stroke"
      d="m 1859.3707,1390.1633 -301.1657,300.0745 -67.6531,-73.1091 2.1823,180.0447 82.9297,-2.1823 43.6472,-49.1031 117.8474,113.4827 42.5561,-42.556 29.4618,27.2795 40.3737,-48.0119 39.2825,50.1942 51.2854,-45.8295 -16.3677,-18.5501 170.2241,-163.677 19.6412,9.8206 36.009,-34.9177 33.8266,25.0971 151.674,-142.9446 86.0952,-123.4658 72.5286,-80.2444 304.0029,-300.9165 -259.2512,-257.70797 -313.2618,314.80497 -115.7371,-114.19397 -35.4927,40.1222 21.6043,18.51794 -66.356,33.94953 -95.676,81.7876 67.8991,64.8128 -40.1222,-40.1222 -101.8487,106.4781 z"
      id="Zone6"
      inkscape:label="EveryDay LifeStyle" />
+  <text
+     xml:space="preserve"
+     style="font-size:54.3807px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="2607.9375"
+     y="943.86749"
+     id="text2-7-8-3-4-7"
+     transform="matrix(0.73653204,0.00359644,-0.00499623,1.3576898,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8-1-1-4"
+       x="2607.9375"
+       y="943.86749"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 9 - EveryDay Lifestyle</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;stroke-opacity:1;paint-order:markers fill stroke"
      d="m 942.77951,1464.3635 121.12099,3.2736 v -38.1913 l 160.4034,2.1823 99.2974,-104.7532 -60.0149,-62.1973 3.2736,-30.553 74.2002,-64.3797 30.553,-16.3677 108.0269,102.571 25.0971,-26.1884 -106.9356,-104.7532 91.6591,-89.4768 34.9177,2.1824 69.8356,-88.38561 84.0208,-78.56496 -1.0912,-43.6472 -0.1128,23.93916 11.9595,-8.87318 63.2696,63.65541 55.5538,-59.02593 15.0459,-39.35062 63.7906,51.29938 48.0119,-33.82658 49.1031,-31.64422 19.6413,-8.72944 -4.3648,-84.02086 -94.9326,-98.2062 -49.1031,-56.74136 2.1823,-72.01788 -63.2884,-54.559 15.2765,-19.64124 -67.6531,-54.55899 -17.4589,26.18831 -35.8457,61.08404 -237.6469,-222.21526 -190.2589,168.76948 -34.9178,-25.09713 -78.5649,4.36472 -31.6443,25.09713 4.3648,14.18534 -214.96249,2.18236 1.09118,292.43624 163.67701,-5.4559 6.5471,181.13588 -170.22411,34.91776 1.09118,224.78305 60.0149,111.3004 -3.27354,65.4708 -25.09714,1.0912 z"
      id="Zone3"
      inkscape:label="High Street UM" />
+  <text
+     xml:space="preserve"
+     style="font-size:54.3807px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="1509.9703"
+     y="451.85825"
+     id="text2-7-8-3"
+     transform="matrix(0.73653617,-0.00261148,0.0064471,1.3576837,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan2-7-8-1"
+       x="1509.9703"
+       y="451.85825"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.94817;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 7 - High Street (Upper Mall)</tspan></text>
   <path
      style="fill:#d3d3d3;fill-opacity:1;stroke:#000000;stroke-opacity:1;paint-order:markers fill stroke"
      d="m 2105.9774,917.68237 -117.8475,-118.93862 -101.4797,65.4708 -63.2884,-53.46782 -13.0942,40.37366 -54.559,53.46782 -68.7443,-58.92372 -8.7295,6.54708 1.0912,17.45888 -89.4768,79.65614 -66.5619,89.47671 -37.1002,-3.2735 -84.0208,86.2032 102.5709,112.3916 -26.1883,25.0971 28.3707,28.3707 -27.2795,34.9177 64.3796,69.8356 41.4648,-14.1854 134.2152,130.9416 -18.5501,43.6472 153.8564,-159.3123 2.1823,-173.4976 101.4798,-106.9356 -26.1883,-21.8236 93.8414,-86.2032 68.7444,-37.10015 -25.0972,-18.55006 z"
@@ -58257,50 +58293,14 @@
      inkscape:label="Prime Faishon LM/UM" />
   <text
      xml:space="preserve"
-     style="font-size:66.9936px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.4778;paint-order:markers fill stroke"
-     x="376.26273"
-     y="785.3858"
-     id="text2"
-     transform="scale(0.6762017,1.4788487)"><tspan
+     style="font-size:52.9042px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:2.86812;stroke-linecap:butt;stroke-dasharray:none;paint-order:markers fill stroke"
+     x="285.27649"
+     y="1458.8442"
+     id="text2-7-8-3-4"
+     transform="matrix(0.51449331,-0.49755366,0.97201785,1.0036456,0,0)"><tspan
        sodipodi:role="line"
-       id="tspan2"
-       x="376.26273"
-       y="785.3858"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.4778;stroke-opacity:1">Zone 7 - Leisure Quarter</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:66.9936px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.4778;paint-order:markers fill stroke"
-     x="1608.7389"
-     y="442.17868"
-     id="text2-0"
-     transform="scale(0.6762017,1.4788487)"><tspan
-       sodipodi:role="line"
-       id="tspan2-1"
-       x="1608.7389"
-       y="442.17868"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.4778;stroke-opacity:1">Zone 3 - High Street UM</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:66.9936px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.4778;paint-order:markers fill stroke"
-     x="1678.3821"
-     y="1490.8518"
-     id="text2-2"
-     transform="matrix(0.5957687,-0.31985684,0.69952482,1.3029422,0,0)"><tspan
-       sodipodi:role="line"
-       id="tspan2-0"
-       x="1678.3821"
-       y="1490.8518"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.4778;stroke-opacity:1">Zone 6 - EveryDay Lifestyle</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:66.9936px;font-family:Arial;-inkscape-font-specification:Arial;fill:#1a1a1a;fill-opacity:0.27707;stroke:#000000;stroke-width:1.4778;paint-order:markers fill stroke"
-     x="2386.9749"
-     y="704.12793"
-     id="text2-0-7"
-     transform="scale(0.6762017,1.4788487)"><tspan
-       sodipodi:role="line"
-       id="tspan2-1-6"
-       x="2386.9749"
-       y="704.12793"
-       style="fill:#fdfffa;fill-opacity:1;stroke:#fffffc;stroke-width:1.4778;stroke-opacity:1">Zone 4 - Prime Fashion UM</tspan></text>
+       id="tspan2-7-8-1-1"
+       x="285.27649"
+       y="1458.8442"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#fffffc;stroke-width:2.86812;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1">Zone 8 - Prime Fashion (Upper Mall)</tspan></text>
 </svg>
